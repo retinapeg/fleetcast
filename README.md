@@ -2,7 +2,7 @@ FleetCast forecasts yellow-taxi pickups for the next half hour in Manhattan's bu
 
 ## Result
 
-On February 15–28, 2025, boosted trees had a **mean absolute error of 10.830 pickups per zone per half hour**, compared with **14.291** for the strongest baseline on the test period: repeating the previous half hour's count. Both scores cover the same 13,440 forecasts and can be recalculated from the [saved predictions](artifacts/first-run/predictions.csv.gz). [Benchmark report](artifacts/first-run/REPORT.md)
+Across 13,440 forecasts for February 15–28, 2025, the boosted-tree model missed by **10.830 pickups per zone per half hour** on average, measured by absolute error. Repeating the previous half hour’s count had a mean absolute error of **14.291** on the same forecasts. It was the most accurate baseline during that test period. [Saved predictions](artifacts/first-run/predictions.csv.gz) · [Benchmark report](artifacts/first-run/REPORT.md)
 
 Reproduce: `uv run python -m fleetcast prepare && uv run python -m fleetcast run --output artifacts/reproduction`
 
